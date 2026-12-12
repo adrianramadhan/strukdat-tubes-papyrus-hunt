@@ -1,0 +1,4 @@
+papyrus
+*.o
+*.dSYM/
+.DS_Store
